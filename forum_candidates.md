@@ -1,6 +1,6 @@
 # Forum Discovery Candidates
 
-- Generated: `2026-11-30T09:30:01Z`
+- Generated: `2026-12-07T09:29:54Z`
 - Reviewed shortlist size: `25`
 - Display threshold: `0.45`
 - Add entries manually to `daos.json` after review.
@@ -9,8 +9,8 @@
 
 | Protocol | Category | TVL | Fees 7d | Forum | Latest Post | Score | Reason |
 |---|---|---:|---:|---|---|---:|---|
-| Huma | RWA | $347.37M | $604.2K | [ok](https://forum.huma.finance) | 2026-11-26T10:43:58Z | 1.00 | Validated forum with recent activity; blended score 1.00 clears the add-now threshold. |
-| Tydro | Lending | $455.00M | $244.5K | [ok](https://forum.tydro.com) | 2026-11-23T00:13:00Z | 0.94 | Validated forum with recent activity; blended score 0.94 clears the add-now threshold. |
+| Huma | RWA | $357.05M | $741.6K | [ok](https://forum.huma.finance) | 2026-12-06T20:39:54Z | 1.00 | Validated forum with recent activity; blended score 1.00 clears the add-now threshold. |
+| Tydro | Lending | $510.11M | $393.7K | [ok](https://forum.tydro.com) | 2026-12-04T17:41:13Z | 1.00 | Validated forum with recent activity; blended score 1.00 clears the add-now threshold. |
 
 ## Review
 
@@ -20,29 +20,29 @@ _None_
 
 | Protocol | Category | TVL | Fees 7d | Forum | Latest Post | Score | Reason |
 |---|---|---:|---:|---|---|---:|---|
-| Veda | Onchain Capital Allocator | $1.46B | $1.04M | [dns_error](https://gov.veda.tech) | - | 0.80 | Forum hostname did not resolve. |
-| Grove Finance | Onchain Capital Allocator | $809.02M | $665.5K | [dns_error](https://gov.grove.finance) | - | 0.80 | Forum hostname did not resolve. |
-| Upshift | Onchain Capital Allocator | $518.89M | $595.2K | [dns_error](https://gov.upshift.finance) | - | 0.80 | Forum hostname did not resolve. |
-| OnRe | RWA | $292.60M | $527.4K | [dns_error](https://gov.onre.finance) | - | 0.80 | Forum hostname did not resolve. |
-| Rocket Pool | Liquid Staking | $792.53M | $303.8K | [dns_error](https://gov.rocketpool.net) | - | 0.80 | Forum hostname did not resolve. |
-| Saturn | Stablecoin Wrapper | $123.00M | $2.01M | [dns_error](https://gov.saturn.credit) | - | 0.80 | Forum hostname did not resolve. |
-| Convex Finance | Yield | $381.45M | $324.8K | [dns_error](https://gov.convexfinance.com) | - | 0.80 | Forum hostname did not resolve. |
-| Forward Industries SOL | Liquid Staking | $281.38M | $256.1K | [timeout](https://gov.forwardindustries.com) | - | 0.80 | Forum probe timed out. |
-| Liquid Collective | Liquid Staking | $461.17M | $222.1K | [dns_error](https://gov.liquidcollective.io) | - | 0.80 | Forum hostname did not resolve. |
-| mETH Protocol | Liquid Staking | $386.57M | $159.9K | [dns_error](https://gov.methprotocol.xyz) | - | 0.80 | Forum hostname did not resolve. |
-| RockawayX | Risk Curators | $262.30M | $190.4K | [dns_error](https://gov.rockawayx.com) | - | 0.80 | Forum hostname did not resolve. |
-| THORChain DEX | Dexs | $55.64M | $1.73M | [dns_error](https://gov.thorchain.org) | - | 0.79 | Forum hostname did not resolve. |
-| Curvance | Lending | $136.16M | $101.4K | [dns_error](https://gov.curvance.com) | - | 0.79 | Forum hostname did not resolve. |
-| Tornado Cash | Privacy | $565.83M | $54.6K | [http_404](https://gov.eth.limo) | - | 0.79 | Forum probe returned HTTP 404. |
-| cap | Lending | $137.89M | $92.6K | [dns_error](https://gov.cap.app) | - | 0.79 | Forum hostname did not resolve. |
-| Frankencoin | CDP | $52.58M | $244.7K | [dns_error](https://gov.frankencoin.com) | - | 0.79 | Forum hostname did not resolve. |
-| Concrete | Onchain Capital Allocator | $1.02B | $46.3K | [dns_error](https://gov.concrete.xyz) | - | 0.79 | Forum hostname did not resolve. |
-| Phantom SOL | Liquid Staking | $119.73M | $99.0K | [dns_error](https://gov.phantom.com) | - | 0.79 | Forum hostname did not resolve. |
-| Hyperithm | Risk Curators | $168.22M | $83.5K | [dns_error](https://gov.hyperithm.com) | - | 0.79 | Forum hostname did not resolve. |
-| Reservoir Protocol | CDP | $92.95M | $106.1K | [dns_error](https://gov.reservoir.xyz) | - | 0.79 | Forum hostname did not resolve. |
-| Clearstar | Risk Curators | $126.69M | $88.8K | [tls_error](https://gov.clearstar.xyz) | - | 0.79 | TLS handshake failed while probing the forum. |
-| Ember | RWA | $84.59M | $111.7K | [dns_error](https://gov.ember.so) | - | 0.79 | Forum hostname did not resolve. |
-| Dolomite | Lending | $38.49M | $437.1K | [dns_error](https://gov.dolomite.io) | - | 0.79 | Forum hostname did not resolve. |
+| Veda | Onchain Capital Allocator | $1.27B | $1.06M | [dns_error](https://gov.veda.tech) | - | 0.80 | Forum hostname did not resolve. |
+| Upshift | Onchain Capital Allocator | $520.26M | $845.2K | [dns_error](https://gov.upshift.finance) | - | 0.80 | Forum hostname did not resolve. |
+| Grove Finance | Onchain Capital Allocator | $755.64M | $691.9K | [dns_error](https://gov.grove.finance) | - | 0.80 | Forum hostname did not resolve. |
+| Concrete | Onchain Capital Allocator | $892.33M | $273.4K | [dns_error](https://gov.concrete.xyz) | - | 0.80 | Forum hostname did not resolve. |
+| Rocket Pool | Liquid Staking | $715.24M | $276.6K | [dns_error](https://gov.rocketpool.net) | - | 0.80 | Forum hostname did not resolve. |
+| Liquid Collective | Liquid Staking | $415.46M | $307.7K | [dns_error](https://gov.liquidcollective.io) | - | 0.80 | Forum hostname did not resolve. |
+| mETH Protocol | Liquid Staking | $338.82M | $180.8K | [dns_error](https://gov.methprotocol.xyz) | - | 0.80 | Forum hostname did not resolve. |
+| THORChain DEX | Dexs | $46.30M | $1.70M | [dns_error](https://gov.thorchain.org) | - | 0.79 | Forum hostname did not resolve. |
+| Convex Finance | Yield | $326.42M | $155.0K | [dns_error](https://gov.convexfinance.com) | - | 0.79 | Forum hostname did not resolve. |
+| Tornado Cash | Privacy | $483.64M | $120.6K | [http_404](https://gov.eth.limo) | - | 0.79 | Forum probe returned HTTP 404. |
+| Yield Basis | Leveraged Farming | $55.19M | $479.0K | [http_403](https://forum.yieldbasis.com) | - | 0.79 | Forum probe returned HTTP 403. |
+| Ember | RWA | $102.84M | $157.1K | [dns_error](https://gov.ember.so) | - | 0.79 | Forum hostname did not resolve. |
+| Forward Industries SOL | Liquid Staking | $61.28M | $244.5K | [timeout](https://gov.forwardindustries.com) | - | 0.79 | Forum probe timed out. |
+| Curvance | Lending | $129.35M | $103.1K | [dns_error](https://gov.curvance.com) | - | 0.79 | Forum hostname did not resolve. |
+| Lagoon | Onchain Capital Allocator | $146.75M | $83.4K | [dns_error](https://gov.lagoon.finance) | - | 0.79 | Forum hostname did not resolve. |
+| Railgun | Privacy | $89.75M | $136.7K | [dns_error](https://gov.railgun.org) | - | 0.79 | Forum hostname did not resolve. |
+| cap | Lending | $121.58M | $93.1K | [dns_error](https://gov.cap.app) | - | 0.79 | Forum hostname did not resolve. |
+| Galaxy Curation | Risk Curators | $136.48M | $79.6K | [dns_error](https://gov.galaxy.com) | - | 0.79 | Forum hostname did not resolve. |
+| Phantom SOL | Liquid Staking | $102.24M | $109.9K | [dns_error](https://gov.phantom.com) | - | 0.79 | Forum hostname did not resolve. |
+| Project X | Dexs | $30.96M | $727.8K | [dns_error](https://gov.prjx.com) | - | 0.79 | Forum hostname did not resolve. |
+| CommunityV3 | Dexs | $36.43M | $376.1K | unvalidated | - | 0.79 | No candidate forum URLs were available to probe. |
+| Clearstar | Risk Curators | $105.52M | $84.0K | [tls_error](https://gov.clearstar.xyz) | - | 0.79 | TLS handshake failed while probing the forum. |
+| KPK | Risk Curators | $187.86M | $54.8K | [http_403](https://forum.kpk.io) | - | 0.79 | Forum probe returned HTTP 403. |
 
 ## Existing But Broken
 
